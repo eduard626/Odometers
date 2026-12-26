@@ -1,0 +1,9 @@
+# Send only the Basalt source and the vcpkg git history.
+*
+!third_party/basalt
+!.git/modules/third_party/basalt/modules/thirdparty/vcpkg
+third_party/basalt/build
+# These files can change when the source does not. Thus they cause unnecessary builds.
+.git/modules/third_party/basalt/modules/thirdparty/vcpkg/index
+.git/modules/third_party/basalt/modules/thirdparty/vcpkg/logs
+.git/modules/third_party/basalt/modules/thirdparty/vcpkg/FETCH_HEAD
